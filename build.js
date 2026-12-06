@@ -353,7 +353,7 @@ function buildIndex(site, catalogue, posts, artists) {
         Minimal plate. Cyan stamp. No soft edges.
       </p>
       <div class="hero-actions">
-        <a class="btn primary" href="/catalogue/aoa/">AOA EP</a>
+        <a class="btn primary" href="/catalogue/architectures/">ARCHITECTURES</a>
         <a class="btn ghost" href="https://opal-sapphire-leaf-spark.grok.me/" rel="noopener noreferrer" target="_blank">MAGMA</a>
       </div>
       <div class="hero-meta" aria-hidden="true">

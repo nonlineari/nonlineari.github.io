@@ -1,5 +1,60 @@
 [
   {
+    "slug": "architectures",
+    "title": "ARCHITECTURES",
+    "artist": "Gooooose",
+    "cat_label": "VISUAL MUSIC",
+    "cats": [
+      "visual-music",
+      "nlsrecords",
+      "architectures",
+      "l-system",
+      "gooooose"
+    ],
+    "summary": "ARCHITECTURES EP. Five visualist masters. L-system visual music. Git for @nlsrecords. Midnight drop 7 December 2026.",
+    "body": "ARCHITECTURES is a five-track visual-music EP by Gooooose, catalogue NSR1140019, published 2018 and issued on iama.cc at midnight 7 December 2026.\n\nThe plate is an L-system. A visualist reads the record. The masters are Linden (vis 41), Domino (vis 46), Voronoi (vis 43), PointCloud ver2 (vis 44), and Ouroboros [v3] (vis 45). Ten Eight Seven. Stereo. 160k on this plate.\n\nPlay is the cursor. Line is the impulse. The record is the five tracks. Shanghai / London / Hong Kong. NLS Records.\n\nThe git is the distribution: clone, play, keep.",
+    "cover": "/assets/covers/architectures.jpg",
+    "shop_url": "https://github.com/nonlineari/architectures",
+    "git_url": "https://github.com/nonlineari/architectures",
+    "year": "2026",
+    "tracks": [
+      {
+        "title": "Linden",
+        "duration": "4:19",
+        "audio": "/assets/audio/architectures/linden.mp3"
+      },
+      {
+        "title": "Domino",
+        "duration": "5:19",
+        "audio": "/assets/audio/architectures/domino.mp3"
+      },
+      {
+        "title": "Voronoi",
+        "duration": "4:14",
+        "audio": "/assets/audio/architectures/voronoi.mp3"
+      },
+      {
+        "title": "PointCloud ver2",
+        "duration": "4:38",
+        "audio": "/assets/audio/architectures/pointcloud-ver2.mp3"
+      },
+      {
+        "title": "Ouroboros [v3]",
+        "duration": "4:10",
+        "audio": "/assets/audio/architectures/ouroboros-v3.mp3"
+      }
+    ],
+    "artist_url": "/artists/jimmy-howe/",
+    "released": "7 Dec 2026",
+    "formats": [
+      {
+        "name": "Digital EP",
+        "detail": "MP3 160k / 44.1 kHz / stereo",
+        "sku": "NSR1140019"
+      }
+    ]
+  },
+  {
     "slug": "aoa",
     "title": "AOA",
     "artist": "Naked Nuras Loves Rave",

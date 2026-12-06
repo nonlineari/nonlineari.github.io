@@ -1,5 +1,60 @@
 [
   {
+    "slug": "architectures",
+    "title": "ARCHITECTURES",
+    "artist": "Gooooose",
+    "cat_label": "VISUAL MUSIC",
+    "cats": [
+      "visual-music",
+      "nlsrecords",
+      "architectures",
+      "l-system",
+      "gooooose"
+    ],
+    "summary": "ARCHITECTURES EP. Five visualist masters. L-system visual music. Git for @nlsrecords. Midnight drop 7 December 2026.",
+    "body": "ARCHITECTURES is a five-track visual-music EP by Gooooose, catalogue NSR1140019, published 2018 and issued on iama.cc at midnight 7 December 2026.\n\nThe plate is an L-system. A visualist reads the record. The masters are Linden (vis 41), Domino (vis 46), Voronoi (vis 43), PointCloud ver2 (vis 44), and Ouroboros [v3] (vis 45). Ten Eight Seven. Stereo. 160k on this plate.\n\nPlay is the cursor. Line is the impulse. The record is the five tracks. Shanghai / London / Hong Kong. NLS Records.\n\nThe git is the distribution: clone, play, keep.",
+    "cover": "/assets/covers/architectures.jpg",
+    "shop_url": "https://github.com/nonlineari/architectures",
+    "git_url": "https://github.com/nonlineari/architectures",
+    "year": "2026",
+    "tracks": [
+      {
+        "title": "Linden",
+        "duration": "4:19",
+        "audio": "/assets/audio/architectures/linden.mp3"
+      },
+      {
+        "title": "Domino",
+        "duration": "5:19",
+        "audio": "/assets/audio/architectures/domino.mp3"
+      },
+      {
+        "title": "Voronoi",
+        "duration": "4:14",
+        "audio": "/assets/audio/architectures/voronoi.mp3"
+      },
+      {
+        "title": "PointCloud ver2",
+        "duration": "4:38",
+        "audio": "/assets/audio/architectures/pointcloud-ver2.mp3"
+      },
+      {
+        "title": "Ouroboros [v3]",
+        "duration": "4:10",
+        "audio": "/assets/audio/architectures/ouroboros-v3.mp3"
+      }
+    ],
+    "artist_url": "/artists/jimmy-howe/",
+    "released": "7 Dec 2026",
+    "formats": [
+      {
+        "name": "Digital EP",
+        "detail": "MP3 160k / 44.1 kHz / stereo",
+        "sku": "NSR1140019"
+      }
+    ]
+  },
+  {
     "slug": "aoa",
     "title": "AOA",
     "artist": "Naked Nuras Loves Rave",
@@ -12,7 +67,7 @@
       "magma"
     ],
     "summary": "AOA EP. Four 160k masters. MAGMA interpreter. Git for @nlsrecords. Friday drop 18 September 2026.",
-    "body": "AOA EP is a four-track plate from the 010819 master session, released as a Friday drop on iama.cc, as MAGMA, and as a public git for @nlsrecords.\n\nMAGMA is the neuro-linguistic visual interpreter: type a sentence; the four axioms grow it as magma. Dual machines — Noise protocol vs Improved Noise — ride MORE'S LOW and TRACK FOR. GETAFIX is MixKey. TRYTO is surplus circulation.\n\nNaked Nuras Loves Rave. NLS Records. Hong Kong. Visual music. The git is the distribution: clone, play, keep.",
+    "body": "AOA EP is a four-track plate from the 010819 master session, released as a Friday drop on iama.cc, as MAGMA, and as a public git for @nlsrecords.\n\nMAGMA is the neuro-linguistic visual interpreter: type a sentence; the four axioms grow it as magma. Dual machines \u2014 Noise protocol vs Improved Noise \u2014 ride MORE'S LOW and TRACK FOR. GETAFIX is MixKey. TRYTO is surplus circulation.\n\nNaked Nuras Loves Rave. NLS Records. Hong Kong. Visual music. The git is the distribution: clone, play, keep.",
     "cover": "/assets/covers/aoa.svg",
     "shop_url": "https://github.com/nonlineari/aoa-ep",
     "git_url": "https://github.com/nonlineari/aoa-ep",
@@ -56,7 +111,7 @@
       "downtempo",
       "experimental ambient"
     ],
-    "summary": "The moment you step off you bed and into the desk, the separation of the world is at the most exceptional movement in an instance. The idea coming from your…",
+    "summary": "The moment you step off you bed and into the desk, the separation of the world is at the most exceptional movement in an instance. The idea coming from your\u2026",
     "body": "The moment you step off you bed and into the desk, the separation of the world is at the most exceptional movement in an instance. The idea coming from your mind as a psychological response to the music in your device, playing to the dance you bring to your portal of creativity. The digital world can identify your mood, the diaspora of social engineered prison of your mental state, the disregarding of private live of the creator, noise from the street, the people you live with and the connection on social network all is a force by your own network of your mentalism. The noise left you wondering how long you have time to work before your hours of creativeness is left, how emails and messages, shouting or bleeps from your laptop or cell phone starts to send you off into another space in front of you. The fact is clear, we are constantly bombarded with ideas, sound field and visual synthesia. When you sleep your mind have dream of unwanted messages, images or character of an unknown reason. The rime of state of sleep can be rather like the internet, the portal to a world you have yet to discover. (The SARC oncogene)",
     "tracks": [
       {
@@ -100,7 +155,7 @@
       "downtempo experimental",
       "experimental ambient"
     ],
-    "summary": "It is an infinite composition or not of competition instead looking for ways to design and improve the technical side of things but of course one that you are…",
+    "summary": "It is an infinite composition or not of competition instead looking for ways to design and improve the technical side of things but of course one that you are\u2026",
     "body": "It is an infinite composition or not of competition instead looking for ways to design and improve the technical side of things but of course one that you are following the people who is more capable of designing an infinite state of loop in Sound Design but correct me for waiting on the next project these practices are worth exploring.\n\nprecision of a musician\nThe concept of rhythmic precision is all about having the control to perform rhythms accurately every time we play. People argue that good, organic music has a loose feel, and I agree with that. But even that loose feeling needs to be accurately executed for it to sound loose at all times.\n\nIn our relational universe, memory can be conceived by the collapse of any system. I like, remembering, reconnecting and doesn't have to be reflections or nostalgia about some information like chaos has an explanation in random solo equations....",
     "tracks": [
       {
@@ -219,8 +274,8 @@
       "didm",
       "idm"
     ],
-    "summary": "From the refinery: From the side country to the backcountry, a tour that group of youngster share with the new mountain range. Foremost the region is hard to…",
-    "body": "From the refinery:\n\nFrom the side country to the backcountry, a tour that group of youngster share with the new mountain range. Foremost the region is hard to reach for and our guide is as awesome as man who have dominated this sport for decades. The kindness, caring and strong she is, as well as natural beauty with the perfect movement and standing from great command on her boarding.\n\nThe way as a tall kind of girl, slim but strong…, appeal more to these girls that define the best out of anyone, and that is a pro, with creative, energetic and most of all, cool. Soon the status if they know they have all earn their turns and make the most of each run, awesome run and unbelievable geometrics, biometric higher than most peaks they run on.., turning in high speed pulling out the turns, and spins, each with form, is unbelievable.\n\nThe legacy of those lines, the mountain did no justice, does no harm's way…. As the way the acknowledgement of a society, and the common goal to contour the range as freestyle and ride solitary..with you or another friend, your soul mate, the one who saves you, maybe.\n\nThe intended character should be a young woman who need to come to term with herself with her wish to start a family, and with the struggle between her life in the mountains and the county she grown up in Japan, a distance that she wants from knowing she rather travel the world then seeking love in her life.",
+    "summary": "From the refinery: From the side country to the backcountry, a tour that group of youngster share with the new mountain range. Foremost the region is hard to\u2026",
+    "body": "From the refinery:\n\nFrom the side country to the backcountry, a tour that group of youngster share with the new mountain range. Foremost the region is hard to reach for and our guide is as awesome as man who have dominated this sport for decades. The kindness, caring and strong she is, as well as natural beauty with the perfect movement and standing from great command on her boarding.\n\nThe way as a tall kind of girl, slim but strong\u2026, appeal more to these girls that define the best out of anyone, and that is a pro, with creative, energetic and most of all, cool. Soon the status if they know they have all earn their turns and make the most of each run, awesome run and unbelievable geometrics, biometric higher than most peaks they run on.., turning in high speed pulling out the turns, and spins, each with form, is unbelievable.\n\nThe legacy of those lines, the mountain did no justice, does no harm's way\u2026. As the way the acknowledgement of a society, and the common goal to contour the range as freestyle and ride solitary..with you or another friend, your soul mate, the one who saves you, maybe.\n\nThe intended character should be a young woman who need to come to term with herself with her wish to start a family, and with the struggle between her life in the mountains and the county she grown up in Japan, a distance that she wants from knowing she rather travel the world then seeking love in her life.",
     "tracks": [
       {
         "n": 1,
@@ -253,7 +308,7 @@
       "idm",
       "instrumental"
     ],
-    "summary": "Remarks: Science of silence I have seen their point of views and their sight of the post modernist. What have I had to conclude or collude with these post…",
+    "summary": "Remarks: Science of silence I have seen their point of views and their sight of the post modernist. What have I had to conclude or collude with these post\u2026",
     "body": "Remarks:\nScience of silence\nI have seen their point of views and their sight of the post modernist. What have I had to conclude or collude with these post modernist at most in some dance off parties or some luxury clothing brands oral's montague.\nIn the most, and of the most of course is all in their interest for almost in the warmest and highest regards to gain their popularity. A show for show, and most popularized variety shows. It is no long 1917, and for the establishment on POP-ART have been with us for 50 years, and the art world in the last century is so hard to learn from the best of the best, as an artists?\nKitsch art, post modernism and street art. Minimalism, Dada and the rest is already historically manifesto with NFT and token arts in the last few years.\nTechnologies and art will always be at the forefront of the artworld, although unlikely coming from me or in my writing, that this kind of art movement in visual and sound have been pretty much a quick glance over there and here for another outlook. What does it really suppose to sound like and feel like when you should pay any attention towards their future, our future as post human actively looking for a mechanical reproduction or a copy on originality. I have the role of being an artist and a technologist cannot help you to reflectively paid attention to an art world of diversity, gender or racial determinism in the daylighting of how the Situ in the art world is colluding with entertainment, politic and the climate change.\nAnybody with the right kind of mind would noticed how unjust and bias is the artworld is doing at the moment, by bring in all them street artists to say paint in the legal space and equally saying stop what you are doing since we will provide you a shelter and refuge so you can be safer from the streets. In another sense, painters are divided by the standardization of policy and political will or what we known them as reformed artists, mostly coming from China since the 80's when they are gathering their pace to\nproduce less propaganda art and begin their self expressionistic thinking about art and society and their role to their uncanny way of runaway success as the 90's and 2K hits and miss, with their independent thinking about not giving up a career as an artists.\nAt least to say thinking it will last forever to be a complete successful career guarantee by the Western Institutions. These run away success, literally saying finger up to the State, and you know it ain't the United States.",
     "tracks": [
       {
@@ -295,7 +350,7 @@
     "artist": "ITEM",
     "cat_label": "NLS",
     "cats": [],
-    "summary": "Distant static is a collection of tracks created over a period of six months. It documents a time of freeform experimentation creating patches on digital and…",
+    "summary": "Distant static is a collection of tracks created over a period of six months. It documents a time of freeform experimentation creating patches on digital and\u2026",
     "body": "Distant static is a collection of tracks created over a period of six months. It documents a time of freeform experimentation creating patches on digital and analog synthesizers, sometimes mixed with field recordings. The results are some moody ambient and drone pieces or more rythmic loop based compositions.\n\nITEM is a French producer and sound designer. He lives in Copenhagen.",
     "tracks": [
       {
@@ -325,7 +380,7 @@
       },
       {
         "n": 6,
-        "title": "The waves of Nazaré",
+        "title": "The waves of Nazar\u00e9",
         "duration": "4:00"
       },
       {
@@ -367,8 +422,8 @@
       "downtempo",
       "experimental ambient"
     ],
-    "summary": "Discrete Geometry (2020) is a sequence of soundtracks that were made at the same time of the EP Hidden Gutenberg EP (2019). Under the same series but entirely…",
-    "body": "Discrete Geometry (2020) is a sequence of soundtracks that were made at the same time of the EP Hidden Gutenberg EP (2019). Under the same series but entirely using a different way to build the compositions from the same producer Naked Nuras Loves Rave. These tracks are entirely played using analogue synths and instruments and then following the same step with ADC to DAC for their use in the mastering studio by Anne Taegert at D&M, Berlin.\n\nThe concept behind the project is if human’s will find water on MARS. The planet exploration of finding water towards transport in a system of flow trap TAXON. The planet forms the furthest point of that network using the basic method of solenoidal, vector, block code and an algorithm of an artificial: machine made structure to create a never seen before geometry of hidden world landscapes in space.\n\nAttuned to the shape of form structures with music concrete/experimental sound of predawn hip-hop in Hong Kong late night sessions. Taped cassettes, Minidisc and early sampling SSD format would change the directions of Naked Nuras Loves Rave's multitracks studio layout and back in to a post analogue movement with DAC-ADC using only selective loudness of these instruments and juxtaposition of percussion and modern drum machine(TR08) and loops, mixing down a live recording solo album.",
+    "summary": "Discrete Geometry (2020) is a sequence of soundtracks that were made at the same time of the EP Hidden Gutenberg EP (2019). Under the same series but entirely\u2026",
+    "body": "Discrete Geometry (2020) is a sequence of soundtracks that were made at the same time of the EP Hidden Gutenberg EP (2019). Under the same series but entirely using a different way to build the compositions from the same producer Naked Nuras Loves Rave. These tracks are entirely played using analogue synths and instruments and then following the same step with ADC to DAC for their use in the mastering studio by Anne Taegert at D&M, Berlin.\n\nThe concept behind the project is if human\u2019s will find water on MARS. The planet exploration of finding water towards transport in a system of flow trap TAXON. The planet forms the furthest point of that network using the basic method of solenoidal, vector, block code and an algorithm of an artificial: machine made structure to create a never seen before geometry of hidden world landscapes in space.\n\nAttuned to the shape of form structures with music concrete/experimental sound of predawn hip-hop in Hong Kong late night sessions. Taped cassettes, Minidisc and early sampling SSD format would change the directions of Naked Nuras Loves Rave's multitracks studio layout and back in to a post analogue movement with DAC-ADC using only selective loudness of these instruments and juxtaposition of percussion and modern drum machine(TR08) and loops, mixing down a live recording solo album.",
     "tracks": [
       {
         "n": 1,
@@ -446,7 +501,7 @@
       "idm",
       "instrumental"
     ],
-    "summary": "This track work like a defunct of the idea when we can no longer function and accepted the experiment for representing a strategic system of seeing only…",
+    "summary": "This track work like a defunct of the idea when we can no longer function and accepted the experiment for representing a strategic system of seeing only\u2026",
     "body": "This track work like a defunct of the idea when we can no longer function and accepted the experiment for representing a strategic system of seeing only surface. And almost connecting upon the concept of high plateau network and budding buildings of a highly dream like disjuncture of manifestation inside the David Bowie's ambient disco, Projecting sound.",
     "tracks": [
       {
@@ -479,7 +534,7 @@
       "downtempo",
       "experimental ambient"
     ],
-    "summary": "Nach Dem Sturm - translate as After the Storm. The feeling of solitude, evoking a time while making music during a huge typhoon thunderstorm, and when the…",
+    "summary": "Nach Dem Sturm - translate as After the Storm. The feeling of solitude, evoking a time while making music during a huge typhoon thunderstorm, and when the\u2026",
     "body": "Nach Dem Sturm - translate as After the Storm. The feeling of solitude, evoking a time while making music during a huge typhoon thunderstorm, and when the recording is done while the storm lasted, sunrises and calmness' arrival.\n\nMaster Engineer - Matt Colton @ Metropolis London, U.K.",
     "tracks": [
       {
@@ -503,7 +558,7 @@
   {
     "slug": "difficult-by-default",
     "title": "Difficult by Default",
-    "artist": "Shoestrüng",
+    "artist": "Shoestr\u00fcng",
     "cat_label": "AMBIENT",
     "cats": [
       "ambient",
@@ -513,8 +568,8 @@
       "ambient electronic pop",
       "cellblock9"
     ],
-    "summary": "There are always a way to interpret a past. It is a classic Shoestrüng playing on his sensibilities of layers, drones and textures, etherial synths and…",
-    "body": "There are always a way to interpret a past. It is a classic Shoestrüng playing on his sensibilities of layers, drones and textures, etherial synths and rhythmic looping melodies.",
+    "summary": "There are always a way to interpret a past. It is a classic Shoestr\u00fcng playing on his sensibilities of layers, drones and textures, etherial synths and\u2026",
+    "body": "There are always a way to interpret a past. It is a classic Shoestr\u00fcng playing on his sensibilities of layers, drones and textures, etherial synths and rhythmic looping melodies.",
     "tracks": [
       {
         "n": 1,
@@ -570,8 +625,8 @@
       "downtempo",
       "experimental ambient"
     ],
-    "summary": "Audio in Temporary Cassette is presented to a larger urban context of cities, I needed to achieve the supporting Patrons to build; in this sense, the finding…",
-    "body": "Audio in Temporary Cassette is presented to a larger urban context of cities, I needed to achieve the supporting Patrons to build; in this sense, the finding of my research throughly by networking environment/equation monetarily and it is no long a cahou in the identity for next position of artnets. But it is the signified horizontal achievement within the open-source area is varied by the integration of digital integrity, and with your help to pre-conceptualize my principle work on the virtual state, the movement on visual music in Hong Kong will have to be more impending on my process to create my vertical-lateral movement from your global support.\n\nIn the new digital milieu of science and engineering, visual in sound are separated from projection the emptiness of space with music that has to find identity through the transitional isolationist, of our noisy, densification: architectonica in digital filmmaking.\n\nThe main idea comes from the architectonica or movements that can only constructed by modularity on visual sound formations and to produce a spatial temporal philosophy via programming the visual using Processing™ software in the opensource project IDE by a various method for cutting, resample and editing.",
+    "summary": "Audio in Temporary Cassette is presented to a larger urban context of cities, I needed to achieve the supporting Patrons to build; in this sense, the finding\u2026",
+    "body": "Audio in Temporary Cassette is presented to a larger urban context of cities, I needed to achieve the supporting Patrons to build; in this sense, the finding of my research throughly by networking environment/equation monetarily and it is no long a cahou in the identity for next position of artnets. But it is the signified horizontal achievement within the open-source area is varied by the integration of digital integrity, and with your help to pre-conceptualize my principle work on the virtual state, the movement on visual music in Hong Kong will have to be more impending on my process to create my vertical-lateral movement from your global support.\n\nIn the new digital milieu of science and engineering, visual in sound are separated from projection the emptiness of space with music that has to find identity through the transitional isolationist, of our noisy, densification: architectonica in digital filmmaking.\n\nThe main idea comes from the architectonica or movements that can only constructed by modularity on visual sound formations and to produce a spatial temporal philosophy via programming the visual using Processing\u2122 software in the opensource project IDE by a various method for cutting, resample and editing.",
     "tracks": [
       {
         "n": 1,
@@ -670,8 +725,8 @@
       "ambient minimal",
       "didm"
     ],
-    "summary": "I created this album out of the temperature of the studio’s renaissance process. I would be trying difference techniques via recording through a proper mixer,…",
-    "body": "I created this album out of the temperature of the studio’s renaissance process. I would be trying difference techniques via recording through a proper mixer, onto cassette tape and then back into the computer. I was looking for watery sound, looking at the differences in warmth during sunrise coming through the window, windiest timing during a typhoon and the emptiness in the atmospheric space within the building after 3am. The sound of the drone is like a click and signal that when the synths are left on for days…it is all about the timing when you begins to recording the next phases and using the most basic rhythms to create a very basic tonal sound, almost linear without layers of complexity that each take is live recorded and balance by the weight of the most subliminal noise and sound.",
+    "summary": "I created this album out of the temperature of the studio\u2019s renaissance process. I would be trying difference techniques via recording through a proper mixer,\u2026",
+    "body": "I created this album out of the temperature of the studio\u2019s renaissance process. I would be trying difference techniques via recording through a proper mixer, onto cassette tape and then back into the computer. I was looking for watery sound, looking at the differences in warmth during sunrise coming through the window, windiest timing during a typhoon and the emptiness in the atmospheric space within the building after 3am. The sound of the drone is like a click and signal that when the synths are left on for days\u2026it is all about the timing when you begins to recording the next phases and using the most basic rhythms to create a very basic tonal sound, almost linear without layers of complexity that each take is live recorded and balance by the weight of the most subliminal noise and sound.",
     "tracks": [
       {
         "n": 1,
@@ -704,8 +759,8 @@
       "drone ambient",
       "experimental ambient"
     ],
-    "summary": "From shifting synthesizers’ backend input to compressor sidechains that these cylindrical notion on generators as a moving baseline almost imperfect and…",
-    "body": "From shifting synthesizers’ backend input to compressor sidechains that these cylindrical notion on generators as a moving baseline almost imperfect and chinoise from an industries of tunnel downpull of sequential order for pattern analogical frequency. NNLR intention to slow shifting through the voices of affective the visual monotonous field dark, intense graphic interface, draws from the smooth distilled. and running through river glide before the sunrise submersed once between time after times.\n\nMy advise to play your setup from the most analogue system to enjoy the downpour of noise gates as if you want the sound to drop off as halve as noises and another halve for compressions.",
+    "summary": "From shifting synthesizers\u2019 backend input to compressor sidechains that these cylindrical notion on generators as a moving baseline almost imperfect and\u2026",
+    "body": "From shifting synthesizers\u2019 backend input to compressor sidechains that these cylindrical notion on generators as a moving baseline almost imperfect and chinoise from an industries of tunnel downpull of sequential order for pattern analogical frequency. NNLR intention to slow shifting through the voices of affective the visual monotonous field dark, intense graphic interface, draws from the smooth distilled. and running through river glide before the sunrise submersed once between time after times.\n\nMy advise to play your setup from the most analogue system to enjoy the downpour of noise gates as if you want the sound to drop off as halve as noises and another halve for compressions.",
     "tracks": [
       {
         "n": 1,
@@ -737,8 +792,8 @@
       "downtempo",
       "experimental ambient"
     ],
-    "summary": "A Title that speaks about movement of ASCII code and the art of coding in ASCII languages. QUANTIZED ALGORITHM IN A PRIORI OF DETERMINE DETERMINANT SEQUENCE…",
-    "body": "A Title that speaks about movement of ASCII code and the art of coding in ASCII languages.\n\nQUANTIZED ALGORITHM\n\nIN A PRIORI OF DETERMINE DETERMINANT SEQUENCE OF TIME\nDESTINE OF DETERMINANT IN TIME AND SPACE QUANTIZE\nA SET OF ALGORITHMIC SEQUENCE OF SPACE IN QUANTIZE.\n\nIn general, for a N-order ΔΣ modulator, the variance of the in-band quantization noise is:..ASCII.",
+    "summary": "A Title that speaks about movement of ASCII code and the art of coding in ASCII languages. QUANTIZED ALGORITHM IN A PRIORI OF DETERMINE DETERMINANT SEQUENCE\u2026",
+    "body": "A Title that speaks about movement of ASCII code and the art of coding in ASCII languages.\n\nQUANTIZED ALGORITHM\n\nIN A PRIORI OF DETERMINE DETERMINANT SEQUENCE OF TIME\nDESTINE OF DETERMINANT IN TIME AND SPACE QUANTIZE\nA SET OF ALGORITHMIC SEQUENCE OF SPACE IN QUANTIZE.\n\nIn general, for a N-order \u0394\u03a3 modulator, the variance of the in-band quantization noise is:..ASCII.",
     "tracks": [
       {
         "n": 1,
@@ -771,7 +826,7 @@
       "nls records",
       "ambient minimal"
     ],
-    "summary": "Inadequacy towards humanity, I'm proceeding to tell the story base on the appalling differences, of temperamental of the artificial intelligent system within…",
+    "summary": "Inadequacy towards humanity, I'm proceeding to tell the story base on the appalling differences, of temperamental of the artificial intelligent system within\u2026",
     "body": "Inadequacy towards humanity, I'm proceeding to tell the story base on the appalling differences, of temperamental of the artificial intelligent system within the George Orwellian world that give us a glimpse of\na parallelism of Intel terrorism and totalitarianism; by Interpretative grid of pulsar production and of divisions.",
     "tracks": [
       {
@@ -820,7 +875,7 @@
       "ambient",
       "ambient electronic"
     ],
-    "summary": "Experimental composer, sound artist, visual artist, J S-Horseman (Jeremy Santiago-Horseman) works with microphone recording, modular synthesis, noise,…",
+    "summary": "Experimental composer, sound artist, visual artist, J S-Horseman (Jeremy Santiago-Horseman) works with microphone recording, modular synthesis, noise,\u2026",
     "body": "Experimental composer, sound artist, visual artist,\nJ S-Horseman (Jeremy Santiago-Horseman) works with microphone recording, modular synthesis, noise, acoustic instrumental and vocal composition, with emphasis on the recording formats of tape concrete and experimental vinyl recording.\n\nThe ambient experimental album by JS-Horseman was produced in 2017. JS use tapes manipulation and recording device in analogue machines to produce a sound that airy echo through the thin atmosphere to create an ambient sound of strange structural landscapes composition of earthly tones.\n\nlocation: Philadelphia, USA",
     "tracks": [
       {
@@ -887,7 +942,7 @@
       "ambient experimental",
       "nonlineari"
     ],
-    "summary": "Despite the name, the approach is only loosely linked to biological evolution, the researchers say in a blog post announcing their results. On an abstract…",
+    "summary": "Despite the name, the approach is only loosely linked to biological evolution, the researchers say in a blog post announcing their results. On an abstract\u2026",
     "body": "Despite the name, the approach is only loosely linked to biological evolution, the researchers say in a blog post announcing their results. On an abstract level, it relies on allowing successful individuals to pass on their characteristics to future generations. The researchers have taken these algorithms and reworked them to work better with deep neural networks and run on large-scale distributed computing systems\n\nreference from\nhttp://blog.openai.com",
     "tracks": [
       {
@@ -945,7 +1000,7 @@
       "dark ambient",
       "italy"
     ],
-    "summary": "SUPERARGOPROJECT was born in 2015, when multi-instrumentalist Francesco Bolognini decided to retire to the tranquillity of his country home to focus on laying…",
+    "summary": "SUPERARGOPROJECT was born in 2015, when multi-instrumentalist Francesco Bolognini decided to retire to the tranquillity of his country home to focus on laying\u2026",
     "body": "SUPERARGOPROJECT was born in 2015, when multi-instrumentalist Francesco Bolognini decided to retire to the tranquillity of his country home to focus on laying down his first album as a solo artist.\n\nThe metaphysics of SuperArgoProject have made a parallelism between ambient and the experimental, in fact if the tension between NLS Records and SUPERARGOPROJECT, someone who definitely have a resonate towards the sounds that he create and indeed the resonance of the minimal aspectio is completely architectonic.",
     "tracks": [
       {
@@ -987,7 +1042,7 @@
   },
   {
     "slug": "project-a-a-ver-4-various-artists",
-    "title": "Project AØA ver.4 Various Artists",
+    "title": "Project A\u00d8A ver.4 Various Artists",
     "artist": "NLS Records",
     "cat_label": "AMBIENT",
     "cats": [
@@ -996,8 +1051,8 @@
       "ambient electronic",
       "ambient experimental"
     ],
-    "summary": "Project AØA is an inception for various artists per sa Audio øn Audio, reason is simplicity with the connecting algorithmic system to create hardware or…",
-    "body": "Project AØA is an inception for various artists per sa Audio øn Audio, reason is simplicity with the connecting algorithmic system to create hardware or software to accompany the sound made by producer to fill in that unique void in NLS(online system.)\n\nThe USB Drive will host the album of any Project AØA",
+    "summary": "Project A\u00d8A is an inception for various artists per sa Audio \u00f8n Audio, reason is simplicity with the connecting algorithmic system to create hardware or\u2026",
+    "body": "Project A\u00d8A is an inception for various artists per sa Audio \u00f8n Audio, reason is simplicity with the connecting algorithmic system to create hardware or software to accompany the sound made by producer to fill in that unique void in NLS(online system.)\n\nThe USB Drive will host the album of any Project A\u00d8A",
     "tracks": [
       {
         "n": 1,
@@ -1066,7 +1121,7 @@
         "detail": "Streaming + Download"
       },
       {
-        "name": "Limited Edition USB ProjectAØA ver.4 Drive",
+        "name": "Limited Edition USB ProjectA\u00d8A ver.4 Drive",
         "detail": "USB Flash Drive",
         "sku": "NE-LEUP"
       }
@@ -1181,8 +1236,8 @@
       "classic ambient",
       "minimal ambient"
     ],
-    "summary": "Particle alludes to the fragmented reality of everyday life, deconstructing the urban fabric to reveal a city that exists as much in an immaterial web of…",
-    "body": "Particle alludes to the fragmented reality of everyday life, deconstructing the urban fabric to reveal a city that exists as much in an immaterial web of connections as it does in actual space. In todayʼs cities, new spaces have appeared along the places we know and live in: spaces of flows, webs of connections for communication, exchange and control that have come to transcend the limitations of actual physical space. In what is one of the main driving forces behind globalisation, traditional ideas of territory have almost been dissolved, while new centres of power are emerging at the nodal points that regulate the flows of global networks.\n\nAnd instead we are designing an early scratch record without vocal in capacities of a theme, a kind of metadata principle on information design from a virtual dialogue of manifestation on soundtracks. The analogies of spatial construct format for asymmetric signifier sound. A simple of visual graphic is transformation over rotating cut-up mode as [R/t=n] and then whatever the pathological condition of spatial converted source and pattern are universally an experimental, if not architectural theory in generative art. For approaching the documented condition, an arrangements for connecting sequence of elements are graphic and data range.\nWhatever is systematically triggered the principle re-arrangements of the short and long numbers are completely a movement of formats and of warrants on Pi's generative equalities or generally randomizing by repeat.\n\nNonlinear Records have been building a website for creators to engineer not only facts of essentially the brains to building a system for visualist and performing artists, we call these engineers because they create projects like programmer, and in the order of changing the landscape of the art world by a post.human post.modernist idea of embodiment to create their design that has experimentation and novel to the idea.\n\nVisuals and music is an art of realization such as the condition for controlling temporal and spatial intermediate field for networked performance. Music has the most constant changes for anyone whom can bring to the visuals. And the most common and commanding FORMATS that of space time principles.\nAs we know, Form follow functions and a design for the kind of Informing spatial experience for audience to a set of music they are willing to play.\n\nPreviously released titles: A Visualist Film Sound, Particle (feat. Matthias Kispert & A Visualist) - Single\n\nMichael Faulkner, DFUSE",
+    "summary": "Particle alludes to the fragmented reality of everyday life, deconstructing the urban fabric to reveal a city that exists as much in an immaterial web of\u2026",
+    "body": "Particle alludes to the fragmented reality of everyday life, deconstructing the urban fabric to reveal a city that exists as much in an immaterial web of connections as it does in actual space. In today\u02bcs cities, new spaces have appeared along the places we know and live in: spaces of flows, webs of connections for communication, exchange and control that have come to transcend the limitations of actual physical space. In what is one of the main driving forces behind globalisation, traditional ideas of territory have almost been dissolved, while new centres of power are emerging at the nodal points that regulate the flows of global networks.\n\nAnd instead we are designing an early scratch record without vocal in capacities of a theme, a kind of metadata principle on information design from a virtual dialogue of manifestation on soundtracks. The analogies of spatial construct format for asymmetric signifier sound. A simple of visual graphic is transformation over rotating cut-up mode as [R/t=n] and then whatever the pathological condition of spatial converted source and pattern are universally an experimental, if not architectural theory in generative art. For approaching the documented condition, an arrangements for connecting sequence of elements are graphic and data range.\nWhatever is systematically triggered the principle re-arrangements of the short and long numbers are completely a movement of formats and of warrants on Pi's generative equalities or generally randomizing by repeat.\n\nNonlinear Records have been building a website for creators to engineer not only facts of essentially the brains to building a system for visualist and performing artists, we call these engineers because they create projects like programmer, and in the order of changing the landscape of the art world by a post.human post.modernist idea of embodiment to create their design that has experimentation and novel to the idea.\n\nVisuals and music is an art of realization such as the condition for controlling temporal and spatial intermediate field for networked performance. Music has the most constant changes for anyone whom can bring to the visuals. And the most common and commanding FORMATS that of space time principles.\nAs we know, Form follow functions and a design for the kind of Informing spatial experience for audience to a set of music they are willing to play.\n\nPreviously released titles: A Visualist Film Sound, Particle (feat. Matthias Kispert & A Visualist) - Single\n\nMichael Faulkner, DFUSE",
     "tracks": [
       {
         "n": 1,
@@ -1245,12 +1300,12 @@
       "ambient minimal",
       "didm"
     ],
-    "summary": "As the progress of internet architecture in scale progression the landscape within an acceptable loudness has become an associate on the newly formed…",
-    "body": "As the progress of internet architecture in scale progression the landscape within an acceptable loudness has become an associate on the newly formed plasticity\n\nA producer producing tracks that are mostly on how to create a louder, non-classifications and only acceptance from the sameness of knowing that they have an hands on the technologies are merely an outcome of their knowledge on undisruptive flow of sound. The accords on how much hard to choose from an array of instruments, and the new set of tools and choices now producer have over a decade ago, therefore we should have an ensembles of weird, structured and uncategorized functions within the entire collective of sound art and musical genesis…even if we know how dance movement and other formalized sound purpose for performance, de musique du lethargic can be in actuality reflect the human's performance as a diverse specia au pre-temp.\n\nIn the absent with the control in the centralization of real values within the accountable human design, how much do we stress in the order to progress by an idea and not bunch of ideologies that could not prevent the unnecessary stress on the conditionals and the plateaus.",
+    "summary": "As the progress of internet architecture in scale progression the landscape within an acceptable loudness has become an associate on the newly formed\u2026",
+    "body": "As the progress of internet architecture in scale progression the landscape within an acceptable loudness has become an associate on the newly formed plasticity\n\nA producer producing tracks that are mostly on how to create a louder, non-classifications and only acceptance from the sameness of knowing that they have an hands on the technologies are merely an outcome of their knowledge on undisruptive flow of sound. The accords on how much hard to choose from an array of instruments, and the new set of tools and choices now producer have over a decade ago, therefore we should have an ensembles of weird, structured and uncategorized functions within the entire collective of sound art and musical genesis\u2026even if we know how dance movement and other formalized sound purpose for performance, de musique du lethargic can be in actuality reflect the human's performance as a diverse specia au pre-temp.\n\nIn the absent with the control in the centralization of real values within the accountable human design, how much do we stress in the order to progress by an idea and not bunch of ideologies that could not prevent the unnecessary stress on the conditionals and the plateaus.",
     "tracks": [
       {
         "n": 1,
-        "title": "Eheur Abelilçtt",
+        "title": "Eheur Abelilc\u0327tt",
         "duration": "3:31"
       },
       {
@@ -1298,16 +1353,16 @@
   },
   {
     "slug": "pho-p",
-    "title": "Phõp",
-    "artist": "Common Information Mødel",
+    "title": "Pho\u0303p",
+    "artist": "Common Information M\u00f8del",
     "cat_label": "NLS",
     "cats": [],
-    "summary": "In the level of under standardisation the Marco view of visual society have to become more involving for the elementary form of subjectivity in time of visual…",
+    "summary": "In the level of under standardisation the Marco view of visual society have to become more involving for the elementary form of subjectivity in time of visual\u2026",
     "body": "In the level of under standardisation the Marco view of visual society have to become more involving for the elementary form of subjectivity in time of visual identity of artist and artTech to formally construct this language of motion design, film and audiovisual; further for the language between levels of constructive and post constructivism, are there much tools to create and less more diatribes to activate la forma grada.",
     "tracks": [
       {
         "n": 1,
-        "title": "Common Information Mødel - Phõp",
+        "title": "Common Information M\u00f8del - Pho\u0303p",
         "duration": "2:17"
       }
     ],
@@ -1334,7 +1389,7 @@
       "downtempo",
       "experimental ambient"
     ],
-    "summary": "By focusing towards the way we produce sound Perhaps we need to focus on how we receive sound The environment is collectively building a data for the network…",
+    "summary": "By focusing towards the way we produce sound Perhaps we need to focus on how we receive sound The environment is collectively building a data for the network\u2026",
     "body": "By focusing towards the way we produce sound\n\nPerhaps we need to focus on how we receive sound\n\nThe environment is collectively building a data for the network of sound authority. Now I supposed, we are building a network, within the environment to create collectivity in the impaired like putting a fabric of invisibly to create information that is able to all understanding of subliminal information from data listener.\n\nSide A\nAbscissa Warfare (Juri Hi Flow Session) 03:14\nACSII Engine 03:04\nMicro Condition (Ambient Form) 03:39\nNeural Network (ATHX XV) 03:09\n\nSide B\nUnited ATHOM XXI 20:58\n\ncut & mastering by dubplates-mastering, Berlin Germany\nPressing by MPO France",
     "tracks": [
       {
@@ -1388,15 +1443,15 @@
   {
     "slug": "simpler-times",
     "title": "Simpler Times",
-    "artist": "Shoestrüng",
+    "artist": "Shoestr\u00fcng",
     "cat_label": "AMBIENT",
     "cats": [
       "ambient",
       "ambient electronic pop",
       "idm"
     ],
-    "summary": "Shoestrüng is a solo project created in 2015. Shoestrüng comes from a variety of creative backgrounds but who's main creative expression are in the Fine Arts…",
-    "body": "Shoestrüng is a solo project created in 2015. Shoestrüng comes from a variety of creative backgrounds but who's main creative expression are in the Fine Arts and Video and Film. His first musical forays in original compositions begin at the age of six. Since then, he has been in various musical groups collaborating in original music writing. The last few years has seen the birth of Shoestrüng as a means of pure musical expressions. At its most simple, engaging in the expression in the passing of time and space and the varied emotions of life expressed through succinct compositions that touch on the depth of personal and the reactionary journey when dealing with people, places and things. He calls Hong Kong home and has for 30+ years. This exposure has played heavily in his personalized approach to sounds and the aura of living in one of the most densely populated places on earth.",
+    "summary": "Shoestr\u00fcng is a solo project created in 2015. Shoestr\u00fcng comes from a variety of creative backgrounds but who's main creative expression are in the Fine Arts\u2026",
+    "body": "Shoestr\u00fcng is a solo project created in 2015. Shoestr\u00fcng comes from a variety of creative backgrounds but who's main creative expression are in the Fine Arts and Video and Film. His first musical forays in original compositions begin at the age of six. Since then, he has been in various musical groups collaborating in original music writing. The last few years has seen the birth of Shoestr\u00fcng as a means of pure musical expressions. At its most simple, engaging in the expression in the passing of time and space and the varied emotions of life expressed through succinct compositions that touch on the depth of personal and the reactionary journey when dealing with people, places and things. He calls Hong Kong home and has for 30+ years. This exposure has played heavily in his personalized approach to sounds and the aura of living in one of the most densely populated places on earth.",
     "tracks": [
       {
         "n": 1,
@@ -1436,8 +1491,8 @@
       "downtempo",
       "nonlineari"
     ],
-    "summary": "Music live like water flowing down mountains. As we understand that the patterns from experimental problem is affecting mostly in our populated world; clean…",
-    "body": "Music live like water flowing down mountains. As we understand that the patterns from experimental problem is affecting mostly in our populated world; clean water and drinkable water is going to be a major agenda in parts of the world's more populated countries like India and China. From the inception view, the present environmental projection of the Earth's resources, the spasticity of raw materials and the climate equations and adds up to one thing which is the destruction, but not the reversal in provisional or the improvement of the Earth. What we have here is to understand there are several issue with ocean, warming and extremity in storms, heat and the plateau. The disappearance of glacier in weather and zones if our willingness to change the way we live, and understand the operative modus of long hours in work life, the world is supporting the species in many way and also notion of the earth own eco-system will survive but maybe as a species of the human race we are not yet the survival of the fittest, we are prone to earthquakes, tsunami or super storms, our structure and sound artefactual is not prone, from destruction and food supplies demise.\n\nThis is the same idea that followups my producer series Naked Nuras Loves Rave third EP ©2012-2017 NLS RECORDINGS",
+    "summary": "Music live like water flowing down mountains. As we understand that the patterns from experimental problem is affecting mostly in our populated world; clean\u2026",
+    "body": "Music live like water flowing down mountains. As we understand that the patterns from experimental problem is affecting mostly in our populated world; clean water and drinkable water is going to be a major agenda in parts of the world's more populated countries like India and China. From the inception view, the present environmental projection of the Earth's resources, the spasticity of raw materials and the climate equations and adds up to one thing which is the destruction, but not the reversal in provisional or the improvement of the Earth. What we have here is to understand there are several issue with ocean, warming and extremity in storms, heat and the plateau. The disappearance of glacier in weather and zones if our willingness to change the way we live, and understand the operative modus of long hours in work life, the world is supporting the species in many way and also notion of the earth own eco-system will survive but maybe as a species of the human race we are not yet the survival of the fittest, we are prone to earthquakes, tsunami or super storms, our structure and sound artefactual is not prone, from destruction and food supplies demise.\n\nThis is the same idea that followups my producer series Naked Nuras Loves Rave third EP \u00a92012-2017 NLS RECORDINGS",
     "tracks": [
       {
         "n": 1,
@@ -1488,8 +1543,8 @@
       "downtempo",
       "experimental ambient"
     ],
-    "summary": "Overall we are only imitating nature and the natural phenomenon within the silence of nature, away from manmade structural designs. It is the urban landscape…",
-    "body": "Overall we are only imitating nature and the natural phenomenon within the silence of nature, away from manmade structural designs. It is the urban landscape within that, we have created an absorption of urban barrels to the absorption in nature and artificiality. Most realistic barriers of pillowing urban hyper-real and sound pockets are what we […]",
+    "summary": "Overall we are only imitating nature and the natural phenomenon within the silence of nature, away from manmade structural designs. It is the urban landscape\u2026",
+    "body": "Overall we are only imitating nature and the natural phenomenon within the silence of nature, away from manmade structural designs. It is the urban landscape within that, we have created an absorption of urban barrels to the absorption in nature and artificiality. Most realistic barriers of pillowing urban hyper-real and sound pockets are what we [\u2026]",
     "tracks": [
       {
         "n": 1,
@@ -1586,8 +1641,8 @@
       "downtempo",
       "experimental ambient"
     ],
-    "summary": "To define this EP - Rundown Rainforest, it is more like a soundscape of ambient and IDM shaped by hip hop; trip hop. A finds in to world of spiritual sound,…",
-    "body": "To define this EP - Rundown Rainforest, it is more like a soundscape of ambient and IDM shaped by hip hop; trip hop. A finds in to world of spiritual sound, found sound and music concreté.",
+    "summary": "To define this EP - Rundown Rainforest, it is more like a soundscape of ambient and IDM shaped by hip hop; trip hop. A finds in to world of spiritual sound,\u2026",
+    "body": "To define this EP - Rundown Rainforest, it is more like a soundscape of ambient and IDM shaped by hip hop; trip hop. A finds in to world of spiritual sound, found sound and music concret\u00e9.",
     "tracks": [
       {
         "n": 1,
@@ -1619,8 +1674,8 @@
       "downtempo",
       "experimental ambient"
     ],
-    "summary": "To define this EP - Rundown Rainforest, it is more like a soundscape of ambient and IDM shaped by hip hop; trip hop. A finds in to world of spiritual sound,…",
-    "body": "To define this EP - Rundown Rainforest, it is more like a soundscape of ambient and IDM shaped by hip hop; trip hop. A finds in to world of spiritual sound, found sound and music concreté.",
+    "summary": "To define this EP - Rundown Rainforest, it is more like a soundscape of ambient and IDM shaped by hip hop; trip hop. A finds in to world of spiritual sound,\u2026",
+    "body": "To define this EP - Rundown Rainforest, it is more like a soundscape of ambient and IDM shaped by hip hop; trip hop. A finds in to world of spiritual sound, found sound and music concret\u00e9.",
     "tracks": [
       {
         "n": 1,
@@ -1691,8 +1746,8 @@
       "ambient",
       "nlsrecords"
     ],
-    "summary": "At the moment the Earth is define by a very few who have THE IDEA to create motion in response to THE INFINITELY FASTER WORLD that IS becoming A PROCESSOR of the new genre of…",
-    "body": "At the moment the Earth is define by a very few who have THE IDEA to create motion in response to THE INFINITELY FASTER WORLD that IS becoming A PROCESSOR of the new genre of COMPUTERISE. Three kinds of organization GOV, COM, ORG will take the lead into THE FUTURE of our children and the […]",
+    "summary": "At the moment the Earth is define by a very few who have THE IDEA to create motion in response to THE INFINITELY FASTER WORLD that IS becoming A PROCESSOR of the new genre of\u2026",
+    "body": "At the moment the Earth is define by a very few who have THE IDEA to create motion in response to THE INFINITELY FASTER WORLD that IS becoming A PROCESSOR of the new genre of COMPUTERISE. Three kinds of organization GOV, COM, ORG will take the lead into THE FUTURE of our children and the [\u2026]",
     "cover": "",
     "shop_url": "",
     "year": null,
@@ -1706,8 +1761,8 @@
       "ambient",
       "beats"
     ],
-    "summary": "The Project AOA Part III release as a part of the on going series of Project AOA albums. At an undefine location and disclosed area, the context of everything, you could every…",
-    "body": "The Project AOA Part III release as a part of the on going series of Project AOA albums. At an undefine location and disclosed area, the context of everything, you could every imagine about what a way to say the worst thing about someone and at any point of no escape. You know that there […]",
+    "summary": "The Project AOA Part III release as a part of the on going series of Project AOA albums. At an undefine location and disclosed area, the context of everything, you could every\u2026",
+    "body": "The Project AOA Part III release as a part of the on going series of Project AOA albums. At an undefine location and disclosed area, the context of everything, you could every imagine about what a way to say the worst thing about someone and at any point of no escape. You know that there [\u2026]",
     "cover": "",
     "shop_url": "",
     "year": null,
