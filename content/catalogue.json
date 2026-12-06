@@ -11,8 +11,8 @@
       "l-system",
       "gooooose"
     ],
-    "summary": "ARCHITECTURES EP. Five visualist masters. L-system visual music. Git for @nlsrecords. Midnight drop 7 December 2026.",
-    "body": "ARCHITECTURES is a five-track visual-music EP by Gooooose, catalogue NSR1140019, published 2018 and issued on iama.cc at midnight 7 December 2026.\n\nThe plate is an L-system. A visualist reads the record. The masters are Linden (vis 41), Domino (vis 46), Voronoi (vis 43), PointCloud ver2 (vis 44), and Ouroboros [v3] (vis 45). Ten Eight Seven. Stereo. 160k on this plate.\n\nPlay is the cursor. Line is the impulse. The record is the five tracks. Shanghai / London / Hong Kong. NLS Records.\n\nThe git is the distribution: clone, play, keep.",
+    "summary": "ARCHITECTURES EP. Five visualist masters. L-system visual music. A vinyl test pressing was made. Midnight drop 7 December 2026.",
+    "body": "ARCHITECTURES is a five-track visual-music EP by Gooooose, catalogue NSR1140019, published 2018 and issued on iama.cc at midnight 7 December 2026.\n\nThe plate is an L-system. A visualist reads the record. The masters are Linden (vis 41), Domino (vis 46), Voronoi (vis 43), PointCloud ver2 (vis 44), and Ouroboros [v3] (vis 45). Ten Eight Seven. Stereo. 160k on this plate. A vinyl test pressing was made.\n\nPlay is the cursor. Line is the impulse. The record is the five tracks. Shanghai / London / Hong Kong. NLS Records.\n\nThe git is the distribution: clone, play, keep.",
     "cover": "/assets/covers/architectures.jpg",
     "shop_url": "https://github.com/nonlineari/architectures",
     "git_url": "https://github.com/nonlineari/architectures",
@@ -51,6 +51,10 @@
         "name": "Digital EP",
         "detail": "MP3 160k / 44.1 kHz / stereo",
         "sku": "NSR1140019"
+      },
+      {
+        "name": "Vinyl",
+        "detail": "Test pressing"
       }
     ]
   },
